@@ -1,0 +1,10 @@
+{
+  "total_pnl": 10296958.94,
+  "overall_win_rate": 41.1,
+  "best_sentiment_to_trade": "Greed",
+  "worst_sentiment_to_trade": "Neutral",
+  "top_symbol_by_pnl": "@107",
+  "average_leverage": 0.0,
+  "total_trades": 211224,
+  "unique_traders": 32
+}
